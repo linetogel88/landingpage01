@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linetgl168.vercel.app/sitemap.xml
